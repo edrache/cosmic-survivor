@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Emoji Survivors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- HUD -->
+        <div id="hud">
+            <div id="xp-container">
+                <div id="xp-bar"></div>
+            </div>
+            <div id="stats">
+                <span id="level-display">Level: 1</span>
+                <span id="timer-display">00:00</span>
+                <span id="hp-display">HP: 100/100</span>
+            </div>
+        </div>
+
+        <!-- Overlays -->
+        <div id="menu-overlay">
+            <h1 id="menu-title">🚀 Space Survivors</h1>
+            <button id="start-button">START MISSION</button>
+        </div>
+
+        <div id="level-up-overlay" class="hidden">
+            <h2>Select Upgrade</h2>
+            <div id="upgrade-options">
+                <!-- Buttons will be injected here -->
+            </div>
+        </div>
+
+        <div id="game-over-overlay" class="hidden">
+            <h1>MISSION FAILED</h1>
+            <p id="final-stats"></p>
+            <button id="restart-button">RETRY</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
