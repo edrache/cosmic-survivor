@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚀 Cosmic Survivor: Emoji Edition
 
 Dynamiczna gra typu survival/roguelike stworzona w HTML5 Canvas i JavaScript, gdzie cała oprawa graficzna oparta jest na emoji. Przetrwaj hordy kosmicznych najeźdźców, zbieraj gwiazdy i ulepszaj swój statek!
@@ -33,3 +34,6 @@ Następnie wejdź na: `http://localhost:8000`
 
 ---
 Projekt stworzony jako wariacja gry *Vampire Survivors*.
+=======
+# cosmic-survivor
+>>>>>>> 4b6fb39f61be2674d1da8015e2f33a393393fb73
